@@ -85,7 +85,7 @@ Google Domains pasó a **Squarespace Domains**, así que el DNS se administra ah
 
 ### Google Business Profile
 
-1. Entra a [business.google.com](https://business.google.com). Como ya existe la ficha en Maps (`https://maps.app.goo.gl/d2knArkiNGx9ULUk8`), **reclámala o verifícala** en vez de crear una nueva, para no duplicarla.
+1. Entra a [business.google.com](https://business.google.com). Como ya existe la ficha en Maps (`https://maps.app.goo.gl/kU9okGLJQ3DS9HGSA`), **reclámala o verifícala** en vez de crear una nueva, para no duplicarla.
 2. Categoría principal: *Agencia de marketing*. Secundarias: *Diseñador de sitios web*, *Servicio de marketing en Internet*.
 3. **Sitio web:** `https://compercreativo.com`. **Teléfono / WhatsApp:** `+57 301 5531822`.
 4. Usa el mismo nombre, dirección y teléfono que en la web. Esa coincidencia exacta es la que mejora el posicionamiento local en Bogotá.
